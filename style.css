@@ -222,7 +222,7 @@ main hr {
   margin: 20px 0;
   white-space: nowrap;
 }
-.services-list p{
+.services-list p {
   font-size: 1rem;
   letter-spacing: 1px;
 }
@@ -422,7 +422,7 @@ nav .icon {
 }
 
 @media only screen and (max-width: 600px) {
-  #navBar{
+  #navBar {
     padding-top: 5%;
   }
 
@@ -430,7 +430,7 @@ nav .icon {
     width: 140px;
     height: 40px;
   }
-  
+
   nav .icon {
     display: block;
     font-size: 2rem;
@@ -526,12 +526,12 @@ nav .icon {
     flex-direction: column;
   }
 
-.btn{
-  font-size: 1.3rem;
-  font-weight: 500;
-  width: 150px;
-  padding: 10px 15px;
-}
+  .btn {
+    font-size: 1.3rem;
+    font-weight: 500;
+    width: 150px;
+    padding: 10px 15px;
+  }
   .copyright {
     font-size: 1rem;
     text-align: center;
@@ -540,8 +540,7 @@ nav .icon {
 }
 
 @media only screen and (max-width: 1000px) and (min-width: 601px) {
-  
-   .right img{
+  .right img {
     height: 50px;
   }
   nav .icon {
@@ -570,11 +569,10 @@ nav .icon {
     cursor: pointer;
   }
   .intro-text {
-        padding-right: 10px;
+    padding-right: 10px;
     margin-top: 20px;
-  
   }
-  .intro-text .intro{
+  .intro-text .intro {
     font-size: 1.4rem;
   }
   .intro-text .intro span {
@@ -589,7 +587,7 @@ nav .icon {
     border: none;
   }
 
-   .about-col-1 {
+  .about-col-1 {
     display: none;
   }
 
