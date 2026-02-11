@@ -216,7 +216,7 @@ main hr {
 .services-list div > i {
   font-size: 2.5rem;
 }
-.services-list div .Ser-title {
+.services-list .Ser-title {
   font-size: 1.9rem;
   font-weight: 500;
   margin: 20px 0;
@@ -333,7 +333,7 @@ main hr {
 }
 
 .contact-left .sub-title {
-  font-size: 60px;
+  font-size: 4rem;
   text-align: left;
   font-weight: 600;
   color: var(--darkColor);
@@ -503,29 +503,35 @@ nav .icon {
 
   .about-col-1 img {
     background: rgba(27, 151, 227, 0.578);
-    width: 300px;
+    width: 250px;
     text-align: center;
-    height: 400px;
+    height: 300px;
     background-position: center;
   }
 
   .sub-title {
-    font-size: 2rem;
+    font-size: 2.2rem;
   }
-
+.about-col-2 .Bio-intro{
+  font-size: 1.1rem;
+}
   .tab-links {
     font-size: 1.5rem;
     font-weight: 900;
     margin-right: 20px;
   }
-
+  .services-list .Ser-title {
+    font-size: 1.6rem;
+  }
   .work img {
     height: 350px;
   }
   #contact {
     flex-direction: column;
   }
-
+.contact-left .sub-title{
+  font-size: 2.2rem;
+}
   .btn {
     font-size: 1.3rem;
     font-weight: 500;
@@ -602,10 +608,10 @@ nav .icon {
   .work img {
     height: 500px;
   }
-  .layer p {
-    font-size: 1.5rem;
-  }
 
+  .services-list .Ser-title {
+    font-size: 1.6rem;
+  }
   .layer a {
     font-size: 1.9rem;
     padding: 20px;
